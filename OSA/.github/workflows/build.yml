@@ -1,4 +1,4 @@
-name: Build OSA APK
+name: Build-OSA-APK
 
 on:
   push:
