@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OSA</string>
+    <string name="app_full_name">Offline Smart Attendance</string>
+    <string name="channel_check_in">Check-In Notifications</string>
+    <string name="channel_check_out">Check-Out Notifications</string>
+    <string name="channel_late">Late Arrival Notifications</string>
+    <string name="channel_missing">Missing Checkout Notifications</string>
+    <string name="channel_summary">Daily Summary Notifications</string>
+    <string name="channel_monthly">Monthly Report Notifications</string>
+</resources>

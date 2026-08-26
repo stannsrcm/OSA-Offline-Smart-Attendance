@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-files-path name="osa_exports" path="exports/" />
+    <external-files-path name="osa_backups" path="backups/" />
+    <cache-path name="osa_cache" path="." />
+</paths>
